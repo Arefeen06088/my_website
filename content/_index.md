@@ -98,29 +98,33 @@ sections:
       title: Recent News
       subtitle: ''
       text: |
+        ## <span style="color: white; font-size: 21px;"><center>**2025**</center>
+        <div style="width: 80%; height: 0.5px; background: linear-gradient(to right, lightgray, white, lightgray); margin: 10px 0;"></div>
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Apr, 2025] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif has succesfully presented his thesis proposal titled "Toward AI-Driven Behavioral Interventions in Digital Twin Systems for Improved Health Outcomes"</a>.
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Apr, 2025] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Two of Asif's papers titled “LEAD: Localized Explanations with Adversarial Decision Boundary Characterization for Interpretable Disease Prediction” and "MealMeter: Using Multimodal Sensing and Machine Learning for Automatically Estimating Nutrition Intake" got accepted at the <a href="https://embc.embs.org/2025/">IEEE Engineering in Medicine and Biology Society (EMBC) conference</a>.
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Feb, 2025] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif’s paper titled “Cost-Effective Multitask Active Learning in Wearable Sensor Systems” got accepted at the Sensors</a>.
+
+        - - -
+
         ## <span style="color: white; font-size: 21px;"><center>**2024**</center>
         <div style="width: 80%; height: 0.5px; background: linear-gradient(to right, lightgray, white, lightgray); margin: 10px 0;"></div>
 
         - - -
 
-        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[May, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Shovito and Asif received 2024 CHS Student Heat and Health Research Challenge Award.
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Oct, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif received NSF Student Travel Award to attend IEEE BHI'24 at Houston, TX.
 
         - - -
 
-        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Jan, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif's poster GlyCoach won the best poster award on ASU College of Health Solutions Faculty Research Day.
-
-        - - -
-
-        ## <span style="color: white; font-size: 21px;"><center>**2023**</center>
-        <div style="width: 80%; height: 0.5px; background: linear-gradient(to right, lightgray, white, lightgray); margin: 10px 0;"></div>
-
-        - - -
-
-        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Nov, 2023] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif received the NIH T32 Institutional Training Grant for AI in Precision Nutrition (AIPrN) Research.
-
-        - - -
-
-        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Aug, 2023] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif received NSF Student Travel Award to attend IEEE BHI'23 at Pittsburgh, PA.
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Sept, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif’s paper titled “GlyMan: Glycemic Management using Patient-Centric Counterfactuals” got accepted at the IEEE BHI 2024.
 
         - - -
       # Page type to display. E.g. post, talk, publication...

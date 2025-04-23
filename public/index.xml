@@ -1,16 +1,88 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Hugo Academic CV Theme</title>
+    <title>Asiful Arefeen</title>
     <link>http://localhost:1313/</link>
       <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-    <description>Hugo Academic CV Theme</description>
+    <description>Asiful Arefeen</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate>
     <image>
       <url>http://localhost:1313/media/icon_hu3b4159647b8d51e665f37f26ed292d53_8763_512x512_fill_lanczos_center_3.png</url>
-      <title>Hugo Academic CV Theme</title>
+      <title>Asiful Arefeen</title>
       <link>http://localhost:1313/</link>
     </image>
+    
+    <item>
+      <title>LEAD: Localized Explanations with Adversarial Decision Boundary Characterization for Interpretable Disease Prediction</title>
+      <link>http://localhost:1313/publication/lead/</link>
+      <pubDate>Mon, 07 Apr 2025 21:09:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/lead/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>MealMeter: Using Multimodal Sensing and Machine Learning for Automatically Estimating Nutrition Intake</title>
+      <link>http://localhost:1313/publication/mealmeter/</link>
+      <pubDate>Mon, 07 Apr 2025 21:09:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/mealmeter/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Preserving Causal Constraints in Counterfactual Explanations for Machine Learning Classifiers</title>
+      <link>http://localhost:1313/event/2025-2-asif-realisticcfs2/</link>
+      <pubDate>Wed, 26 Feb 2025 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/2025-2-asif-realisticcfs2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Cost-Effective Multitask Active Learning in Wearable Sensor Systems</title>
+      <link>http://localhost:1313/publication/cost-effective-multitask-learning/</link>
+      <pubDate>Tue, 25 Feb 2025 01:22:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/cost-effective-multitask-learning/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Towards Unifying Evaluation of Counterfactual Explanations: Leveraging Large Language Models for Human-Centric Assessments</title>
+      <link>http://localhost:1313/event/aa-automated-cf-evaluation/</link>
+      <pubDate>Wed, 15 Jan 2025 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/aa-automated-cf-evaluation/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>TABCF: Counterfactual Explanations for Tabular Data Using a Transformer-Based VAE</title>
+      <link>http://localhost:1313/event/tabcf/</link>
+      <pubDate>Wed, 06 Nov 2024 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/tabcf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Realistic Counterfactual Explanations with Learned Relations</title>
+      <link>http://localhost:1313/event/realistic_cfs/</link>
+      <pubDate>Wed, 02 Oct 2024 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/realistic_cfs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>GlyMan: Glycemic Management using Patient-Centric Counterfactuals</title>
+      <link>http://localhost:1313/publication/glyman/</link>
+      <pubDate>Wed, 25 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/glyman/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>LLM-Guided Counterfactual Data Generation for Fairer AI</title>
+      <link>http://localhost:1313/event/llm_cf/</link>
+      <pubDate>Wed, 28 Aug 2024 12:00:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/llm_cf/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Counterfactual Explainable Recommendation</title>
@@ -399,7 +471,7 @@ renders as
 
 
 
-&lt;div id=&#34;chart-285971346&#34; class=&#34;chart&#34;&gt;&lt;/div&gt;
+&lt;div id=&#34;chart-583462791&#34; class=&#34;chart&#34;&gt;&lt;/div&gt;
 &lt;script&gt;
   async function fetchChartJSON() {
     console.debug(&#39;Hugo Blox fetching chart JSON...&#39;)
@@ -417,7 +489,7 @@ renders as
 
       fetchChartJSON().then(chart =&gt; {
         console.debug(&#39;Plotting chart...&#39;)
-        window.Plotly.newPlot(&#39;chart-285971346&#39;, chart.data, chart.layout, {responsive: true});
+        window.Plotly.newPlot(&#39;chart-583462791&#39;, chart.data, chart.layout, {responsive: true});
       });
     }, 500 );
   })();

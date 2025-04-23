@@ -12,7 +12,7 @@ authors:
 doi: 
 publication: "IEEE International Conference on Wearable and Implantable Body Sensor Networks (BSN’23)"
 featured: false
-tags: [""]
+tags: ["Glucose forecasting"]
 categories: ""
 image:
   caption: ""

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Featured | Hugo Academic CV Theme</title>
+    <title>Featured | Asiful Arefeen</title>
     <link>http://localhost:1313/tags/featured/</link>
       <atom:link href="http://localhost:1313/tags/featured/index.xml" rel="self" type="application/rss+xml" />
     <description>Featured</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 12 Aug 2022 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 07 Apr 2025 21:09:35 -0700</lastBuildDate>
     <image>
       <url>http://localhost:1313/media/icon_hu3b4159647b8d51e665f37f26ed292d53_8763_512x512_fill_lanczos_center_3.png</url>
       <title>Featured</title>
@@ -13,10 +13,10 @@
     </image>
     
     <item>
-      <title>Computational Framework for Sequential Diet Recommendation: Integrating Linear Optimization and Clinical Domain Knowledge</title>
-      <link>http://localhost:1313/publication/diet_assistant/</link>
-      <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/publication/diet_assistant/</guid>
+      <title>LEAD: Localized Explanations with Adversarial Decision Boundary Characterization for Interpretable Disease Prediction</title>
+      <link>http://localhost:1313/publication/lead/</link>
+      <pubDate>Mon, 07 Apr 2025 21:09:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/lead/</guid>
       <description></description>
     </item>
     

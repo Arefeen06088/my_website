@@ -1,16 +1,56 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Recent Talks | Hugo Academic CV Theme</title>
+    <title>Recent Talks | Asiful Arefeen</title>
     <link>http://localhost:1313/event/</link>
       <atom:link href="http://localhost:1313/event/index.xml" rel="self" type="application/rss+xml" />
     <description>Recent Talks</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 28 May 2024 15:00:00 -0700</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 26 Feb 2025 12:30:00 -0700</lastBuildDate>
     <image>
       <url>http://localhost:1313/media/icon_hu3b4159647b8d51e665f37f26ed292d53_8763_512x512_fill_lanczos_center_3.png</url>
       <title>Recent Talks</title>
       <link>http://localhost:1313/event/</link>
     </image>
+    
+    <item>
+      <title>Preserving Causal Constraints in Counterfactual Explanations for Machine Learning Classifiers</title>
+      <link>http://localhost:1313/event/2025-2-asif-realisticcfs2/</link>
+      <pubDate>Wed, 26 Feb 2025 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/2025-2-asif-realisticcfs2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Towards Unifying Evaluation of Counterfactual Explanations: Leveraging Large Language Models for Human-Centric Assessments</title>
+      <link>http://localhost:1313/event/aa-automated-cf-evaluation/</link>
+      <pubDate>Wed, 15 Jan 2025 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/aa-automated-cf-evaluation/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>TABCF: Counterfactual Explanations for Tabular Data Using a Transformer-Based VAE</title>
+      <link>http://localhost:1313/event/tabcf/</link>
+      <pubDate>Wed, 06 Nov 2024 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/tabcf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Realistic Counterfactual Explanations with Learned Relations</title>
+      <link>http://localhost:1313/event/realistic_cfs/</link>
+      <pubDate>Wed, 02 Oct 2024 12:30:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/realistic_cfs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>LLM-Guided Counterfactual Data Generation for Fairer AI</title>
+      <link>http://localhost:1313/event/llm_cf/</link>
+      <pubDate>Wed, 28 Aug 2024 12:00:00 -0700</pubDate>
+      <guid>http://localhost:1313/event/llm_cf/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Counterfactual Explainable Recommendation</title>

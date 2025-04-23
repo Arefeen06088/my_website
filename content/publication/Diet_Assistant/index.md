@@ -13,7 +13,7 @@ authors:
 doi: 
 publication: "International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE 2022)"
 featured: false
-tags: ["featured"]
+tags: ["Intervention with Linear Optimization"]
 categories: ""
 image:
   caption: ""

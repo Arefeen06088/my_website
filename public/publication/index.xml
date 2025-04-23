@@ -1,16 +1,48 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Publications | Hugo Academic CV Theme</title>
+    <title>Publications | Asiful Arefeen</title>
     <link>http://localhost:1313/publication/</link>
       <atom:link href="http://localhost:1313/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 01 Oct 2023 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 07 Apr 2025 21:09:35 -0700</lastBuildDate>
     <image>
       <url>http://localhost:1313/media/icon_hu3b4159647b8d51e665f37f26ed292d53_8763_512x512_fill_lanczos_center_3.png</url>
       <title>Publications</title>
       <link>http://localhost:1313/publication/</link>
     </image>
+    
+    <item>
+      <title>LEAD: Localized Explanations with Adversarial Decision Boundary Characterization for Interpretable Disease Prediction</title>
+      <link>http://localhost:1313/publication/lead/</link>
+      <pubDate>Mon, 07 Apr 2025 21:09:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/lead/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>MealMeter: Using Multimodal Sensing and Machine Learning for Automatically Estimating Nutrition Intake</title>
+      <link>http://localhost:1313/publication/mealmeter/</link>
+      <pubDate>Mon, 07 Apr 2025 21:09:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/mealmeter/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Cost-Effective Multitask Active Learning in Wearable Sensor Systems</title>
+      <link>http://localhost:1313/publication/cost-effective-multitask-learning/</link>
+      <pubDate>Tue, 25 Feb 2025 01:22:35 -0700</pubDate>
+      <guid>http://localhost:1313/publication/cost-effective-multitask-learning/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>GlyMan: Glycemic Management using Patient-Centric Counterfactuals</title>
+      <link>http://localhost:1313/publication/glyman/</link>
+      <pubDate>Wed, 25 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/glyman/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Designing User-Centric Behavioral Interventions to Prevent Dysglycemia with Novel Counterfactual Explanations</title>

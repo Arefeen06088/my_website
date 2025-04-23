@@ -16,9 +16,34 @@ sections:
     content:
       title:  News
       text: |
+        ## <span style="color: white; font-size: 21px;"><center>**2025**</center>
+        <div style="width: 80%; height: 0.5px; background: linear-gradient(to right, lightgray, white, lightgray); margin: 10px 0;"></div>
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Apr, 2025] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif has succesfully presented his thesis proposal titled "Toward AI-Driven Behavioral Interventions in Digital Twin Systems for Improved Health Outcomes"</a>.
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Apr, 2025] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Two of Asif's papers titled “LEAD: Localized Explanations with Adversarial Decision Boundary Characterization for Interpretable Disease Prediction” and "MealMeter: Using Multimodal Sensing and Machine Learning for Automatically Estimating Nutrition Intake" got accepted at the <a href="https://embc.embs.org/2025/">IEEE Engineering in Medicine and Biology Society (EMBC) conference</a>.
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Feb, 2025] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif’s paper titled “Cost-Effective Multitask Active Learning in Wearable Sensor Systems” got accepted at the Sensors</a>.
+
+        - - -
+
         ## <span style="color: white; font-size: 21px;"><center>**2024**</center>
         <div style="width: 80%; height: 0.5px; background: linear-gradient(to right, lightgray, white, lightgray); margin: 10px 0;"></div>
 
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Oct, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif received NSF Student Travel Award to attend IEEE BHI'24 at Houston, TX.
+
+        - - -
+
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[Sept, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif’s paper titled “GlyMan: Glycemic Management using Patient-Centric Counterfactuals” got accepted at the IEEE BHI 2024.
+        
         - - -
 
         <span style="color: white; font-size: 17px; font-family: Tahoma;">\[May, 2024] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Shovito and Asif received 2024 CHS Student Heat and Health Research Challenge Award.
@@ -50,11 +75,11 @@ sections:
 
         - - -
 
-        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[July, 2023] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">In collaboration with Mayo Clinic, EMIL has been awarded the [2023 Mayo Clinic and Arizona State University Alliance for Health Care - Collaborative Research Seed Grant](https://funding.asu.edu/articles/mayo-clinic-and-arizona-state-university-alliance-health-care-2023-collaborative-research) titled "Machine Learning Design to Predict and Manage Postprandial Hyperglycemia in Patients with Type 1 Diabetes"
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[July, 2023] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">In collaboration with Mayo Clinic, EMIL has been awarded the [2023 Mayo Clinic and Arizona State University Alliance for Health Care - Collaborative Research Seed Grant] (https://funding.asu.edu/articles/mayo-clinic-and-arizona-state-university-alliance-health-care-2023-collaborative-research) titled "Machine Learning Design to Predict and Manage Postprandial Hyperglycemia in Patients with Type 1 Diabetes"
 
         - - -
 
-        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[June, 2023] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif received [Garduate College University Grant](https://graduate.asu.edu/current-students/funding-opportunities/awards-and-fellowships/graduate-college-university-grant) from ASU again for 2023-2024 session.
+        <span style="color: white; font-size: 17px; font-family: Tahoma;">\[June, 2023] <span style="color: LightSeaGreen; font-size: 17px; font-family: Tahoma;">Asif received [Garduate College University Grant] (https://graduate.asu.edu/current-students/funding-opportunities/awards-and-fellowships/graduate-college-university-grant) from ASU again for 2023-2024 session.
 
         - - -
 

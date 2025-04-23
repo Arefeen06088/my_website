@@ -46,30 +46,31 @@ profiles:
 interests:
 - Explainable AI
 - Counterfactual XAI
+- Digital Twin Systems
 - Label Efficient AI
-- AI driven intervention design
+- AI Driven Intervention Design
 - Mobile Health
-- Wearable Sensors
+- Passive Sensing
 
 education:
-  - area: PhD Biomedical Informatics
+  - area: PhD Biomedical Informatics & Data Science
     institution: Arizona State University
     date_start: 2021-08-01
     date_end: ''
     summary: |
-      Supervised by Dr Hassan Ghasemzadeh.
+      Supervised by [Dr Hassan Ghasemzadeh](https://ghasemzadeh.com/).
     #button:
       #text: 'Read Thesis'
       #url: 'https://example.com'
-  - area: MS Coumputer Science
+  - area: MS Computer Science
     institution: Arizona State University
     date_start: 2024-01-01
     date_end: ''
-  - area: MS Biomedical Informatics
+  - area: MS Biomedical Informatics & Data Science
     institution: Arizona State University
     date_start: 2021-08-01
     date_end: 2023-05-01
-  - area: BS Electrical Engineering
+  - area: BS Electrical & Electronic Engineering
     institution: Bangladesh University of Eng. & Tech.
     date_start: 2015-02-14
     date_end: 2019-04-09
@@ -162,6 +163,17 @@ languages:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: |
+      <span style="color: white; font-size: 17px;">
+        NSF Student Travel Award to attend IEEE BHI’24
+      </span>
+    url: 
+    certificate_url: 
+    date: '2024-10-09'
+    awarder: National Science Foundation (NSF)
+    icon: NSF
+    summary: |
+
   - title:  |
       <span style="color: white; font-size: 17px;">
         2024 College of Health Solutions (CHS) Student Heat and Health Research Challenge Award    
@@ -196,6 +208,7 @@ awards:
       <span style="color: LightSeaGreen; font-size: 13px;">
         I received NIH T32 NIH T32 Institutional Training Grant for AI in Precision Nutrition (AIPrN) Research. This program holds bootcamps, workshops and webinars on a regular basis.
       </span>
+
   - title: |
       <span style="color: white; font-size: 17px;">
         NSF Student Travel Award to attend IEEE BHI’23
